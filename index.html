@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Independence Day Pakistan</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #013f1d;
+        }
+
+        /* Navbar */
+        nav {
+            background-color: #006600;
+            padding: 0.8rem 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            color: white;
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 1rem;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #00ff99;
+        }
+
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+        }
+
+        .menu-toggle span {
+            background: white;
+            height: 3px;
+            width: 25px;
+            margin: 4px 0;
+            border-radius: 3px;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                flex-direction: column;
+                background-color: #006600;
+                position: absolute;
+                top: 60px;
+                right: 0;
+                width: 100%;
+                padding: 1rem 0;
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .menu-toggle {
+                display: flex;
+            }
+        }
+
+        /* Header */
+        header {
+            position: relative;
+            width: 100%;
+            min-height: 100vh;
+            background-image: url('assets/flag.jpg');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 2rem;
+            color: white;
+        }
+
+        header::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            border: 3px solid white;
+            padding: 1rem 2rem;
+            border-radius: 10px;
+            text-shadow: 0 0 10px white, 0 0 20px white;
+            position: relative;
+        }
+
+        header p {
+            margin-top: 1.5rem;
+            font-size: 1.2rem;
+            max-width: 600px;
+            line-height: 1.6;
+            position: relative;
+        }
+
+        /* Provinces */
+        .provinces-section {
+            background-color: green;
+            padding: 50px 5%;
+            text-align: center;
+        }
+
+        .provinces-section h2 {
+            color: white;
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .province-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .province-card {
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+            max-width: 250px;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .province-card h3 {
+            color: #00aa88;
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+
+        .province-card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .province-card p {
+            margin-top: 10px;
+            font-size: 1rem;
+            color: black;
+        }
+
+        /* National Section */
+        .national-section {
+            background-color: green;
+            padding: 50px 5%;
+            text-align: center;
+        }
+
+        .national-section h2 {
+            color: #00ff99;
+            font-size: 2rem;
+            margin-bottom: 30px;
+        }
+
+        .row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #111;
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+            padding: 20px;
+            max-width: 250px;
+            flex: 1 1 220px;
+            text-align: center;
+        }
+
+        .card h3 {
+            color: #00ffcc;
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+        }
+
+        .card img {
+            width: 80%;
+            border-radius: 10px;
+            display: block;
+            margin: auto;
+        }
+
+        .card p {
+            color: white;
+            margin-top: 10px;
+            font-size: 1rem;
+        }
+
+        /* Anthem Section */
+        .anthem-section {
+            background-color: green;
+            padding: 50px 5%;
+            text-align: center;
+        }
+
+        .anthem-section h1 {
+            color: white;
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .anthem-section video {
+            width: 100%;
+            max-width: 600px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Footer */
+        footer {
+            background-color: #00220f;
+            color: white;
+            text-align: center;
+            padding: 15px 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <a href="#" class="logo">My Website</a>
+        <div class="menu-toggle" id="menu-toggle">
+            <span></span><span></span><span></span>
+        </div>
+        <div class="nav-links" id="nav-links">
+            <a href="#">Home</a>
+            <a href="./History.html">History</a>
+            <a href="./gallery.html">Gallery</a>
+            <a href="./contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <header>
+        <h1>🇵🇰 Happy Independence Day Pakistan</h1>
+        <p>Celebrate 14 August with pride and unity. Remember the sacrifices of our heroes who gave us the gift of freedom. Pakistan Zindabad! 🇵🇰</p>
+    </header>
+
+    <section class="provinces-section">
+        <h2>Provinces</h2>
+        <div class="province-container">
+            <div class="province-card">
+                <h3>Sindh</h3>
+                <img src="assets/sindh.jpg" alt="Sindh">
+                <p>Area: 140,914 sq km</p>
+            </div>
+            <div class="province-card">
+                <h3>Punjab</h3>
+                <img src="assets/punjab.jpg" alt="Punjab">
+                <p>Area: 205,344 sq km</p>
+            </div>
+            <div class="province-card">
+                <h3>Balochistan</h3>
+                <img src="assets/balochistan.jpg" alt="Balochistan">
+                <p>Area: 347,190 sq km</p>
+            </div>
+            <div class="province-card">
+                <h3>KPK</h3>
+                <img src="assets/kpk.jpg" alt="KPK">
+                <p>Area: 101,741 sq km</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="national-section">
+        <h2>National Things</h2>
+        <div class="row">
+            <div class="card">
+                <h3>Animal</h3>
+                <img src="assets/markhor.jpeg" alt="Markhor">
+                <p>Markhor</p>
+            </div>
+            <div class="card">
+                <h3>Bird</h3>
+                <img src="assets/chukar.jpeg" alt="Chukar">
+                <p>Chukar</p>
+            </div>
+            <div class="card">
+                <h3>Flower</h3>
+                <img src="assets/jasmine.jpg" alt="Jasmine">
+                <p>Jasmine</p>
+            </div>
+            <div class="card">
+                <h3>Fruit</h3>
+                <img src="assets/mango.jpeg" alt="Mango">
+                <p>Mango</p>
+            </div>
+            <div class="card">
+                <h3>Game</h3>
+                <img src="assets/hockey.jpg" alt="Hockey">
+                <p>Hockey</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="anthem-section">
+        <h1>Pakistan National Anthem</h1>
+        <video src="assets/anthem.mp4" poster="assets/flag.jpg" controls loop></video>
+    </section>
+
+    <footer>
+        © 2025 Designed by Saif Ur Rehman | Long Live Pakistan 🇵🇰
+    </footer>
+
+    <script>
+        document.getElementById('menu-toggle').addEventListener('click', function () {
+            document.getElementById('nav-links').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

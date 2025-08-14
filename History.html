@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>History of Independence</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #013f1d;
+        color: white;
+    }
+
+    /* Navbar */
+    nav {
+        background-color: #006600;
+        padding: 0.8rem 1rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+    }
+
+    .logo {
+        color: white;
+        font-size: 1.5rem;
+        font-weight: bold;
+        text-decoration: none;
+    }
+
+    .nav-links {
+        display: flex;
+        gap: 1rem;
+    }
+
+    .nav-links a {
+        color: white;
+        text-decoration: none;
+        font-size: 1rem;
+        transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+        color: #00ff99;
+    }
+
+    .menu-toggle {
+        display: none;
+        flex-direction: column;
+        cursor: pointer;
+    }
+
+    .menu-toggle span {
+        background: white;
+        height: 3px;
+        width: 25px;
+        margin: 4px 0;
+        border-radius: 3px;
+    }
+
+    @media (max-width: 768px) {
+        .nav-links {
+            display: none;
+            flex-direction: column;
+            background-color: #006600;
+            position: absolute;
+            top: 60px;
+            right: 0;
+            width: 100%;
+            padding: 1rem 0;
+        }
+
+        .nav-links.active {
+            display: flex;
+        }
+
+        .menu-toggle {
+            display: flex;
+        }
+    }
+
+    /* Main Content */
+    .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+        text-align: center;
+    }
+
+    h1 {
+        margin-top: 20px;
+        font-size: 2rem;
+    }
+
+    p {
+        max-width: 800px;
+        line-height: 1.6;
+        margin-top: 10px;
+        font-size: 1.1rem;
+    }
+
+    .highlight-heading {
+        color: #00ff99;
+        margin-top: 40px;
+        font-size: 1.5rem;
+    }
+
+    /* Card styling */
+    .card {
+        background-color: white;
+        border-radius: 15px;
+        overflow: hidden;
+        margin-top: 30px;
+        max-width: 800px;
+        width: 100%;
+        box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+        border: 5px solid #00ff99;
+    }
+
+    .card img {
+        width: 100%;
+        height: auto;
+        display: block;
+        border-bottom: 5px solid #00ff99;
+    }
+
+    /* Footer styling */
+    footer {
+        background-color: #00220f;
+        color: white;
+        text-align: center;
+        padding: 15px 10px;
+        margin-top: 50px;
+        width: 100%;
+    }
+
+    /* Responsive text */
+    @media (max-width: 768px) {
+        h1 {
+            font-size: 1.8rem;
+        }
+        p {
+            padding: 0 10px;
+            font-size: 1rem;
+        }
+        footer {
+            font-size: 0.9rem;
+        }
+    }
+</style>
+
+
+
+ <meta http-equiv="content-type" content="text/html;charset=utf-8"/>
+    <title>Amazing Slider</title>
+    
+    <!-- Insert to your webpage before the </head> -->
+    <script src="sliderengine/jquery.js"></script>
+    <script src="sliderengine/amazingslider.js"></script>
+    <link rel="stylesheet" type="text/css" href="sliderengine/amazingslider-1.css">
+    <script src="sliderengine/initslider-1.js"></script>
+    <!-- End of head section HTML codes -->
+    
+    
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <a href="#" class="logo">My Website</a>
+        <div class="menu-toggle" id="menu-toggle">
+            <span></span><span></span><span></span>
+        </div>
+        <div class="nav-links" id="nav-links">
+            <a href="index.html">Home</a>
+            <a href="./History.html">History</a>
+            <a href="./gallery.html">Gallery</a>
+            <a href="./contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <h1>History of Independence</h1>
+        <p>
+            Pakistan gained independence from British rule on 14th August 1947, led by the efforts of Quaid-e-Azam Muhammad Ali Jinnah. 
+            This day marks the birth of a nation built on the vision of freedom, unity, and faith.
+        </p>
+
+<!-- Insert to your webpage where you want to display the slider -->
+    
+    <!-- End of body section HTML codes -->
+
+        <h2 class="highlight-heading">Independence (1947)</h2>
+        <p>
+            Pakistan emerged as an independent country on August 14, 1947, after the partition of British India. 
+            Led by Quaid-e-Azam Muhammad Ali Jinnah, the country was created to serve as a homeland for Muslims of the subcontinent.
+        </p>
+
+        <!-- Image Card -->
+        <div class="card">
+            <img src="assets/1.jpg" alt="Pakistan Flag">
+        </div>
+
+         <div class="card">
+            <img src="assets/2.jpeg" alt="Pakistan Flag">
+        </div>
+
+         <div class="card">
+            <img src="assets/3.jpeg" alt="Pakistan Flag">
+        </div>
+
+         <div class="card">
+            <img src="assets/4.jpeg" alt="Pakistan Flag">
+        </div>
+    </div>
+
+    <div class="amazingslider-wrapper" id="amazingslider-wrapper-1" style="display:block;position:relative;max-width:900px;margin:0px auto 98px;">
+        <div class="amazingslider" id="amazingslider-1" style="display:block;position:relative;margin:0 auto;">
+            <ul class="amazingslider-slides" style="display:none;">
+                <li><img src="images/1.jpg" alt="1"  title="1" />
+                </li>
+                <li><img src="images/2.jpeg" alt="2"  title="2" />
+                </li>
+                <li><img src="images/3.jpg" alt="3"  title="3" />
+                </li>
+                <li><img src="images/4.jpeg" alt="4"  title="4" />
+                </li>
+                <li><img src="images/5.jpg" alt="5"  title="5" />
+                </li>
+            </ul>
+            <ul class="amazingslider-thumbnails" style="display:none;">
+                <li><img src="images/1-tn.jpg" alt="1" title="1" /></li>
+                <li><img src="images/2-tn.jpeg" alt="2" title="2" /></li>
+                <li><img src="images/3-tn.jpg" alt="3" title="3" /></li>
+                <li><img src="images/4-tn.jpeg" alt="4" title="4" /></li>
+                <li><img src="images/5-tn.jpg" alt="5" title="5" /></li>
+            </ul>
+        
+
+
+             
+    <!-- Insert to your webpage where you want to display the slider -->
+    <div class="amazingslider-wrapper" id="amazingslider-wrapper-1" style="display:block;position:relative;max-width:900px;padding-left:0px; padding-right:150px;margin:0px auto 0px;">
+        <div class="amazingslider" id="amazingslider-1" style="display:block;position:relative;margin:0 auto;">
+            <ul class="amazingslider-slides" style="display:none;">
+                <li><img src="images/a.jpg" alt="a"  title="a" />
+                </li>
+                <li><img src="images/b.jpg" alt="b"  title="b" />
+                </li>
+                <li><img src="images/c.jpeg" alt="c"  title="c" />
+                </li>
+                <li><img src="images/d.jpg" alt="d"  title="d" />
+                </li>
+                <li><img src="images/e.jpeg" alt="e"  title="e" />
+                </li>
+                <li><img src="images/f.jpg" alt="f"  title="f" />
+                </li>
+                <li><img src="images/g.jpeg" alt="g"  title="g" />
+                </li>
+            </ul>
+            <ul class="amazingslider-thumbnails" style="display:none;">
+                <li><img src="images/a-tn.jpg" alt="a" title="a" /></li>
+                <li><img src="images/b-tn.jpg" alt="b" title="b" /></li>
+                <li><img src="images/c-tn.jpeg" alt="c" title="c" /></li>
+                <li><img src="images/d-tn.jpg" alt="d" title="d" /></li>
+                <li><img src="images/e-tn.jpeg" alt="e" title="e" /></li>
+                <li><img src="images/f-tn.jpg" alt="f" title="f" /></li>
+                <li><img src="images/g-tn.jpeg" alt="g" title="g" /></li>
+            </ul>
+        <div class="amazingslider-engine"><a href="http://amazingslider.com" title="JavaScript Slider">JavaScript Slider</a></div>
+        </div>
+    </div>
+    <!-- End of body section HTML codes -->
+    
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        © 2025 Designed by Saif Ur Rehman | Long Live Pakistan 🇵🇰
+    </footer>
+
+    <!-- JavaScript for mobile menu -->
+    <script>
+        document.getElementById('menu-toggle').addEventListener('click', function () {
+            document.getElementById('nav-links').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

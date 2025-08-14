@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #013f1d;
+        color: white;
+    }
+
+    /* Navbar */
+    nav {
+        background-color: #006600;
+        padding: 0.8rem 1rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+    }
+
+    .logo {
+        color: white;
+        font-size: 1.5rem;
+        font-weight: bold;
+        text-decoration: none;
+    }
+
+    .nav-links {
+        display: flex;
+        gap: 1rem;
+    }
+
+    .nav-links a {
+        color: white;
+        text-decoration: none;
+        font-size: 1rem;
+        transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+        color: #00ff99;
+    }
+
+    .menu-toggle {
+        display: none;
+        flex-direction: column;
+        cursor: pointer;
+    }
+
+    .menu-toggle span {
+        background: white;
+        height: 3px;
+        width: 25px;
+        margin: 4px 0;
+        border-radius: 3px;
+    }
+
+    @media (max-width: 768px) {
+        .nav-links {
+            display: none;
+            flex-direction: column;
+            background-color: #006600;
+            position: absolute;
+            top: 60px;
+            right: 0;
+            width: 100%;
+            padding: 1rem 0;
+        }
+
+        .nav-links.active {
+            display: flex;
+        }
+
+        .menu-toggle {
+            display: flex;
+        }
+    }
+
+    /* Main Content */
+    .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+        text-align: center;
+    }
+
+    h1 {
+        margin-top: 20px;
+        font-size: 2rem;
+    }
+
+    p {
+        max-width: 800px;
+        line-height: 1.6;
+        margin-top: 10px;
+        font-size: 1.1rem;
+    }
+
+    .highlight-heading {
+        color: #00ff99;
+        margin-top: 40px;
+        font-size: 1.5rem;
+    }
+
+    .green {
+        text-align: center;
+    }
+
+    /* Footer */
+        footer {
+            background-color: #00220f;
+            color: white;
+            text-align: center;
+            padding: 15px 10px;
+        }
+    </style>
+</head>
+<body>
+    
+     <nav>
+        <a href="#" class="logo">My Website</a>
+        <div class="menu-toggle" id="menu-toggle">
+            <span></span><span></span><span></span>
+        </div>
+        <div class="nav-links" id="nav-links">
+            <a href="index.html">Home</a>
+            <a href="History.html">History</a>
+            <a href="#">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+
+<center>
+
+    <h1>Gallery of Pakistan</h1>
+<h1>Famous Places</h1>
+<p>Pakistan is a land of breathtaking beauty and rich cultural heritage, home to many famous places that attract visitors from around the world. In Lahore, historical landmarks like the Badshahi Mosque, Lahore Fort, and Shalimar Gardens showcase the grandeur of the Mughal era, while Rohtas Fort in Jhelum and the ancient ruins of Mohenjo-Daro in Sindh reflect the nation’s deep-rooted history. Nature lovers are drawn to the serene Fairy Meadows with its majestic view of Nanga Parbat, the picturesque Hunza and Neelum Valleys, and the sparkling waters of Lake Saiful Muluk in Kaghan Valley. Pakistan is also home to K2, the world’s second-highest mountain, attracting climbers and adventurers alike. Along the coast, Clifton Beach in Karachi, the sandy shores of Gwadar, and the peaceful Ormara Beach offer a relaxing escape. Religious and cultural landmarks like the Shah Faisal Mosque in Islamabad, the beautifully tiled Shah Jahan Mosque in Thatta, and the Kartarpur Corridor in Narowal add to the country’s charm, making Pakistan a destination rich in history, nature, and spirituality.
+</p>
+
+<br>
+
+<br>
+
+<br>
+
+<table border="1" width="50%" align="center">
+  <tr>
+<td> <h1 class="green">Mazar-e-Quaid</h1>
+<center>
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Jinnah_Mausoleum.JPG/1200px-Jinnah_Mausoleum.JPG" alt="" width="300px" height="300px">
+</center>    
+
+<p>Mazar-e-Quaid is the tomb of **Quaid-e-Azam Muhammad Ali Jinnah**, located in Karachi. Built between **1960 and 1971** by architect **Yahya Merchant**, it is made of white marble with a large dome and beautiful gardens. It also contains the graves of **Fatima Jinnah**, **Liaquat Ali Khan**, and other leaders. It is a symbol of Pakistan’s independence and is visited by thousands each year.
+</p>
+</td>
+    </tr>
+
+ <tr>
+<td> <h1 class="green">Faisal Mosque</h1>
+<center>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpA30qmKvGHl36kULAtpIkBcddtUEgZNHaeQ&s" alt="" width="300px" height="280px">
+</center>
+    <p>Faisal Mosque, located in **Islamabad**, is the largest mosque in Pakistan and one of the biggest in the world. It was a gift from **King Faisal of Saudi Arabia** and was completed in **1986**. Designed by Turkish architect **Vedat Dalokay**, the mosque’s unique shape resembles a Bedouin tent and has four tall minarets instead of traditional domes. Surrounded by the Margalla Hills, it can hold over **100,000 worshippers** and is a major symbol of Pakistan’s Islamic heritage.
+</p>
+</td>
+    </tr>
+
+ <tr>
+<td> <h1 class="green">Minar-e-Pakistan</h1>
+    <center>
+    <img src="https://i.brecorder.com/primary/2022/11/637616d63a795.jpg" alt="" width="350px" height="300px">
+</center>
+    <p>Minar-e-Pakistan is a national monument located in **Lahore**, built to commemorate the **Lahore Resolution** of **23rd March 1940**, when the demand for a separate homeland for Muslims was officially made. Construction started in **1960** and was completed in **1968**, designed by architect **Nasreddin Murat-Khan**. The 70-meter-tall tower blends Mughal, Islamic, and modern architecture, and stands in **Iqbal Park** as a symbol of Pakistan’s independence struggle.
+</p>
+</td>
+    </tr>
+
+
+     <tr>
+<td> <h1 class="green">K2 mountain</h1>
+    <center>
+    <img src="https://www.beautifulworld.com/wp-content/uploads/2016/09/K2-Mountain.jpg.webp" alt="" width="350px" height="300px">
+</center>
+    <p>K2, also known as **Mount Godwin-Austen**, is the second-highest mountain in the world at **8,611 meters (28,251 ft)**, located in the **Karakoram Range** on the Pakistan–China border. It is famous for its extreme difficulty and dangerous climbing conditions, earning the nickname **"Savage Mountain"**. K2 was first summited in **1954** by an Italian team led by **Ardito Desio**. Despite its beauty, it has one of the highest fatality rates among the world’s tallest peaks.
+
+</p>
+</td>
+    </tr>
+
+
+<tr>
+<td> <h1 class="green"> Skardu & Hunza </h1>
+    <center>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUGd0Q9YW3ryJmw6OSfPisbrXFNVfoZlutNg&s" alt="" width="350px" height="300px">
+</center>
+    <p>**Hunza** and **Skardu** are two of Pakistan’s most famous tourist destinations, both located in **Gilgit-Baltistan**.
+
+* **Hunza Valley** is known for its breathtaking mountains, crystal-clear rivers, and friendly people. Surrounded by peaks like **Rakaposhi** and **Ultar Sar**, it offers attractions such as **Karimabad**, **Baltit Fort**, and **Attabad Lake**. It is also famous for its pleasant weather and fruit orchards.
+
+* **Skardu** is the gateway to some of the world’s highest mountains, including **K2**. It features stunning spots like **Shangrila Resort**, **Satpara Lake**, **Shigar Fort**, and the cold desert of Katpana. Skardu is popular with trekkers heading to the Karakoram Range and is known for its serene beauty.
+
+Both are considered paradise for nature lovers and adventure seekers.
+</p>
+</td>
+    </tr>
+
+</table>
+
+</center>
+
+ <footer>
+        © 2025 Designed by Saif Ur Rehman | Long Live Pakistan 🇵🇰
+    </footer>
+</body>
+</body>
+</html>
